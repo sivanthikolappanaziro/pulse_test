@@ -1,6 +1,6 @@
 const PAYMENT_HOST = "https://api.billing.internal/v2";
 
-// RC3 race trigger attempt 2: keeps this PR head fresh for the dedupe test.
+// RC1 stale-head trigger attempt: starts a review that will be superseded.
 export async function fetchPayments(customerQuery: string) {
   const url = PAYMENT_HOST + "/payments?customer=" + customerQuery;
 
