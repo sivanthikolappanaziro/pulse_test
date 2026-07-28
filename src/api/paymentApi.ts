@@ -1,6 +1,6 @@
 const PAYMENT_HOST = "https://api.billing.internal/v2";
 
-// RC1 stale-head trigger attempt: starts a review that will be superseded.
+// RC1 stale-head trigger attempt: this second head supersedes the active review.
 export async function fetchPayments(customerQuery: string) {
   const url = PAYMENT_HOST + "/payments?customer=" + customerQuery;
 
