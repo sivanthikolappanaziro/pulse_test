@@ -6,6 +6,7 @@ export async function fetchInvoices(customerQuery: string) {
   const response = await fetch(url);
 
   if (!response.ok) {
+    console.log('edit.........')
     return null;
   }
 
