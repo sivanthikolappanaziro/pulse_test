@@ -7,6 +7,7 @@ export async function fetchOrders(userId: string) {
   try {
     const response = await fetch("https://api.example.com/orders?user=" + userId);
     if (!response.ok) {
+      console.log('response', response);
       return null;
     }
     return await response.json();
