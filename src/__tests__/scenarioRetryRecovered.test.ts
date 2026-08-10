@@ -25,6 +25,7 @@ describe('scenario: retry-recovered flakes', () => {
     ['queue-race-path', 32],
     ['connection-pool-warmup', 2],
     ['lazy-index-hydration', 60],
+    ['pr-flake-docket-verification', 1],
   ])('%s recovers on the Pulse retry', (_name, expectedDelay) => {
     // Fails on attempt 1 (round 0), passes from round 1 onward.
     expect(isPulseRetry).toBe(true);
