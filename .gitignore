@@ -1,0 +1,10 @@
+node_modules/
+
+# Intentionally NOT committed. The Pulse runner picks its install command from which lock file it
+# finds (agent-bridge/runner.js): adding package-lock.json here would switch every run from
+# `npm install` to `npm ci`, changing CI behaviour as a side effect of adding test fixtures.
+package-lock.json
+
+coverage/
+dist/
+.DS_Store
